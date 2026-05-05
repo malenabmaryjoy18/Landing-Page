@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SmartStore — Online Shop</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<!-- NAVBAR -->
+<header class="navbar" id="navbar">
+  <div class="logo">Smart<span>Store</span></div>
+  <nav class="nav-menu" id="navMenu">
+    <a href="#home">Home</a>
+    <a href="#features">Features</a>
+    <a href="#about">About</a>
+    <a href="#join">Get Started</a>
+    <a href="#contact">Contact</a>
+  </nav>
+  <div class="nav-buttons">
+    <button class="btn-outline" onclick="window.location.href='login.html'">Log In</button>
+    <button class="btn-primary" onclick="window.location.href='signup.html'">Sign Up</button>
+  </div>
+  <button class="mobile-toggle" id="mobileToggle">
+    <span></span><span></span><span></span>
+  </button>
+</header>
+
+<!-- HERO -->
+<section class="hero" id="home">
+  <div class="hero-content">
+    <div class="hero-eyebrow">The Smarter Way to Shop</div>
+    <h1>Your One-Stop<br><span>Online Store</span></h1>
+    <p>Discover thousands of products, track your orders, and enjoy a seamless shopping experience — all in one place.</p>
+    <div class="hero-buttons">
+      <button class="btn-primary" onclick="window.location.href='signup.html'">Start Shopping</button>
+      <button class="btn-outline" onclick="document.getElementById('features').scrollIntoView({behavior:'smooth'})">Learn More</button>
+    </div>
+    <div class="stats">
+      <div class="stat-item"><h3>10K+</h3><p>Products Listed</p></div>
+      <div class="stat-item"><h3>5K+</h3><p>Happy Customers</p></div>
+      <div class="stat-item"><h3>99%</h3><p>Satisfaction Rate</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- FEATURES -->
+<section class="section features" id="features">
+  <div class="container">
+    <div class="features-head">
+      <div class="section-tag">Why SmartStore</div>
+      <h2 class="section-title">Everything You Need to Shop Smart</h2>
+      <p class="section-sub">A simple, fast, and reliable platform built for modern shoppers.</p>
+    </div>
+    <div class="features-grid">
+      <div class="feature-card">
+        <div class="feature-icon">🛒</div>
+        <h3>Easy Browsing</h3>
+        <p>Browse thousands of products by category with smart filters and instant search.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon">💳</div>
+        <h3>Secure Checkout</h3>
+        <p>Multiple payment options with encrypted transactions for your peace of mind.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon">📦</div>
+        <h3>Order Tracking</h3>
+        <p>Track your orders in real time from warehouse to your doorstep.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon">🏷️</div>
+        <h3>Best Deals</h3>
+        <p>Exclusive discounts, flash sales, and daily deals curated just for you.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon">↩️</div>
+        <h3>Easy Returns</h3>
+        <p>Hassle-free return policy within 30 days — no questions asked.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon">🔔</div>
+        <h3>Smart Alerts</h3>
+        <p>Get notified about restocks, price drops, and personalized recommendations.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section class="section about" id="about">
+  <div class="container">
+    <div class="about-grid">
+      <div class="about-text">
+        <div class="section-tag">About Us</div>
+        <h2 class="section-title">Built for Shoppers, by Shoppers</h2>
+        <p>SmartStore was built with one goal in mind — to make online shopping as effortless and enjoyable as possible for everyone.</p>
+        <p>We partner with trusted sellers and brands to bring you quality products at competitive prices, all in one convenient platform.</p>
+        <ul class="checklist">
+          <li>Verified sellers and authentic products only</li>
+          <li>Transparent pricing with no hidden fees</li>
+          <li>24/7 customer support via chat and email</li>
+        </ul>
+      </div>
+      <div class="about-visual">
+        <div class="icon-big">🛍️</div>
+        <h3>Shop with Confidence</h3>
+        <p>Thousands of verified products from trusted sellers across the country.</p>
+        <div class="mini-stats">
+          <div class="mini-stat"><h4>10K+</h4><p>Products</p></div>
+          <div class="mini-stat"><h4>98%</h4><p>Satisfied</p></div>
+          <div class="mini-stat"><h4>24/7</h4><p>Support</p></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="cta" id="join">
+  <h2>Ready to Start Shopping?</h2>
+  <p>Join thousands of happy customers and find exactly what you're looking for.</p>
+  <button class="btn-primary" onclick="window.location.href='signup.html'">Create Free Account</button>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer" id="contact">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-col">
+        <span class="logo">Smart<span style="color:#f59e0b;">Store</span></span>
+        <p>Your one-stop online shop for everything you need, delivered fast and reliably.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <a href="#home">Home</a>
+        <a href="#features">Features</a>
+        <a href="#about">About</a>
+      </div>
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <p>Email: support@smartstore.com</p>
+        <p>Phone: 09XX XXX XXXX</p>
+      </div>
+      <div class="footer-col">
+        <h4>Follow Us</h4>
+        <a href="#">Facebook</a>
+        <a href="#">Instagram</a>
+        <a href="#">Twitter</a>
+      </div>
+    </div>
+    <div class="footer-bottom">&copy; 2024 SmartStore. All rights reserved.</div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
